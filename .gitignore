@@ -10,6 +10,9 @@ dist/
 # Do not ignore root-level ESLint config
 !eslint.config.js
 
+# Do not ignore root-level commitlint config
+!commitlint.config.js
+
 # Bun
 bun.lockb
 
