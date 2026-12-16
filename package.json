@@ -25,7 +25,7 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "publint": "publint",
+    "publint": "publint --pack npm",
     "prepare": "husky"
   },
   "lint-staged": {

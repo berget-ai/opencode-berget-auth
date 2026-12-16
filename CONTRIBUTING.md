@@ -236,7 +236,7 @@ Husky + lint-staged run automatically on `git commit`:
 ## Submitting Changes
 
 1. **Open an issue first** for significant changes or new features — we can discuss design before you invest time.
-2. **Write clear commits** — we don't enforce a strict convention, but please describe _what_ and _why_.
+2. **Use Conventional Commits** — commit messages are checked with commitlint (for example, `feat: add device flow` or `fix: handle token refresh`). Releases use `release: X.Y.Z`.
 3. **Ensure CI passes** — the PR must pass `typecheck` (tests are run locally; CI currently runs typecheck only).
 4. **Update docs** — if you change user-facing behavior, update `README.md` or this file.
 5. **Open a Pull Request** against the `main` branch with a clear description.
